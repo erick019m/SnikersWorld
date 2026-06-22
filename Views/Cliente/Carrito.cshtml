@@ -1,0 +1,22 @@
+@model IEnumerable<ejemplolic.Models.Carrito>
+
+<h2>Carrito</h2>
+
+<table class="table">
+
+@foreach(var i in Model)
+{
+<tr>
+<td>@i.Producto?.Nombre</td>
+<td>@i.Cantidad</td>
+<td>@((i.Producto?.Precio ?? 0) * i.Cantidad)</td>
+</tr>
+}
+
+</table>
+
+<h4>Total: @ViewBag.Total Bs.</h4>
+
+<a asp-action="Confirmar" class="btn btn-success">
+Finalizar Compra
+</a>

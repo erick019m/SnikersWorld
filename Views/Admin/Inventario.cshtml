@@ -1,0 +1,52 @@
+@model IEnumerable<ejemplolic.Models.Producto>
+
+<h2>Inventario</h2>
+
+<a asp-action="CrearProducto" class="btn btn-success mb-3">
+    Nuevo Producto
+</a>
+
+<table class="table table-bordered">
+    <thead>
+    <tr>
+        <th>Producto</th>
+        <th>Stock</th>
+        <th>Precio</th>
+        <th></th>
+    </tr>
+    </thead>
+
+    <tbody>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.Nombre</td>
+            <td>@p.Cantidad</td>
+            <td>@p.Precio Bs.</td>
+            
+            <td>
+    <a asp-action="EditarProducto"
+       asp-route-id="@p.Id"
+       class="btn btn-warning btn-sm">
+        Editar
+    </a>
+
+    <form asp-action="EliminarProducto"
+          asp-route-id="@p.Id"
+          method="post"
+          style="display:inline">
+
+        @Html.AntiForgeryToken()
+
+        <button type="submit"
+                class="btn btn-danger btn-sm"
+                onclick="return confirm('¿Eliminar este producto?');">
+            Eliminar
+        </button>
+
+    </form>
+</td>
+        </tr>
+    }
+    </tbody>
+</table>

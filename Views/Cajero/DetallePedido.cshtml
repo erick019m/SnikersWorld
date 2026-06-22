@@ -1,0 +1,16 @@
+@model ejemplolic.Models.Pedido
+
+<h2>Detalle Pedido</h2>
+
+<ul class="list-group">
+
+@foreach(var d in Model.Detalles)
+{
+<li class="list-group-item">
+    @d.Producto?.Nombre -
+    @d.Cantidad x
+    @d.PrecioUnitario
+</li>
+}
+
+</ul>

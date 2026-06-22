@@ -1,0 +1,60 @@
+@model ejemplolic.Models.Producto
+
+@{
+    ViewData["Title"] = "Nuevo Producto";
+}
+
+<div class="container-fluid px-4 mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow mb-4 mt-4">
+                <div class="card-header bg-success text-white py-3">
+                    <h5 class="m-0 font-weight-bold"><i class="fas fa-plus-circle me-2"></i>Registrar Nuevo Producto</h5>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Create" method="post">
+                        @Html.AntiForgeryToken()
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Nombre" class="form-label fw-semibold">Nombre del Producto o Modelo</label>
+                            <input asp-for="Nombre" class="form-control" placeholder="Ej. Nike Air Force 1 / Adidas Forum" />
+                            <span asp-validation-for="Nombre" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Descripcion" class="form-label fw-semibold">Descripción / Detalles</label>
+                            <textarea asp-for="Descripcion" class="form-control" rows="3" placeholder="Talla, color, estado del producto..."></textarea>
+                            <span asp-validation-for="Descripcion" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <label asp-for="Cantidad" class="form-label fw-semibold">Stock Inicial / Cantidad</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="fas fa-layer-group"></i></span>
+                                    <input asp-for="Cantidad" class="form-control" type="number" min="0" placeholder="0" />
+                                </div>
+                                <span asp-validation-for="Cantidad" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Precio" class="form-label fw-semibold">Precio Unitario (Bs.)</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">Bs.</span>
+                                    <input asp-for="Precio" class="form-control" type="number" step="0.01" min="0.01" placeholder="0.00" />
+                                </div>
+                                <span asp-validation-for="Precio" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <hr />
+                        <div class="d-flex gap-2 justify-content-end">
+                            <a asp-action="Index" class="btn btn-secondary px-4 rounded-pill">Cancelar</a>
+                            <button type="submit" class="btn btn-success px-4 rounded-pill">Guardar Producto</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

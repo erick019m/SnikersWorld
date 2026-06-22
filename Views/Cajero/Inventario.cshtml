@@ -1,0 +1,52 @@
+@model IEnumerable<ejemplolic.Models.Producto>
+
+@{
+ViewData["Title"] = "Inventario";
+}
+
+<div class="container-fluid">
+
+```
+<div class="card shadow">
+
+    <div class="card-header bg-primary text-white">
+        Inventario de Productos
+    </div>
+
+    <div class="card-body">
+
+        <table class="table table-striped table-hover">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Producto</th>
+                    <th>Descripción</th>
+                    <th>Stock</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            @foreach (var p in Model)
+            {
+                <tr>
+                    <td>@p.Id</td>
+                    <td>@p.Nombre</td>
+                    <td>@p.Descripcion</td>
+                    <td>@p.Cantidad</td>
+                    <td>Bs. @p.Precio</td>
+                </tr>
+            }
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+```
+
+</div>

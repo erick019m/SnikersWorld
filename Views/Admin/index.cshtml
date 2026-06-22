@@ -1,0 +1,36 @@
+@{
+    ViewData["Title"] = "Panel Administrador";
+}
+
+<div class="container mt-4">
+    <h2>Panel Administrador</h2>
+
+    <div class="row g-3 mt-2">
+        <div class="col-md-4">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <h5>Productos</h5>
+                    <h2>@ViewBag.TotalProductos</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <h5>Usuarios</h5>
+                    <h2>@ViewBag.TotalUsuarios</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bg-warning">
+                <div class="card-body">
+                    <h5>Pedidos</h5>
+                    <h2>@ViewBag.TotalPedidos</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

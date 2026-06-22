@@ -1,0 +1,42 @@
+@model IEnumerable<ejemplolic.Models.Producto>
+
+<div class="row">
+
+@foreach(var p in Model)
+{
+<div class="col-md-4 mb-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h5>@p.Nombre</h5>
+
+<p>@p.Descripcion</p>
+
+<p><strong>@p.Precio Bs.</strong></p>
+
+<form asp-action="AgregarAlCarrito" method="post">
+
+<input type="hidden" name="productoId" value="@p.Id"/>
+
+<input type="number"
+       name="cantidad"
+       value="1"
+       min="1"
+       class="form-control mb-2"/>
+
+<button class="btn btn-success">
+Agregar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+}
+
+</div>

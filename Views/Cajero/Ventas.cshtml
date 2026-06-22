@@ -1,0 +1,19 @@
+@model IEnumerable<ejemplolic.Models.Pedido>
+
+<h2>Pedidos</h2>
+
+<table class="table">
+@foreach(var p in Model)
+{
+<tr>
+<td>@p.IdPedido</td>
+<td>@p.Usuario?.Nombre</td>
+<td>@p.MontoTotal</td>
+<td>
+<a asp-action="DetallePedido" asp-route-id="@p.IdPedido" class="btn btn-info btn-sm">
+Detalle
+</a>
+</td>
+</tr>
+}
+</table>

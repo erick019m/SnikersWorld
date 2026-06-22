@@ -1,0 +1,35 @@
+@model IEnumerable<ejemplolic.Models.Pedido>
+
+<h2>Mis Pedidos</h2>
+
+@foreach(var p in Model)
+{
+<div class="card mb-3">
+
+<div class="card-header">
+Pedido #@p.IdPedido
+</div>
+
+<div class="card-body">
+
+<p>Total: @p.MontoTotal Bs.</p>
+
+<p>Fecha: @p.FechaPedido</p>
+
+<ul>
+
+@foreach(var d in p.Detalles)
+{
+<li>
+@d.Producto?.Nombre
+-
+@d.Cantidad
+</li>
+}
+
+</ul>
+
+</div>
+
+</div>
+}

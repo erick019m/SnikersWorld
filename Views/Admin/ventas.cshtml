@@ -1,0 +1,26 @@
+@model IEnumerable<ejemplolic.Models.Pedido>
+
+<h2>Ventas</h2>
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Cliente</th>
+        <th>Total</th>
+        <th>Fecha</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.IdPedido</td>
+            <td>@p.Usuario?.Nombre</td>
+            <td>@p.MontoTotal Bs.</td>
+            <td>@p.FechaPedido</td>
+        </tr>
+    }
+    </tbody>
+</table>
