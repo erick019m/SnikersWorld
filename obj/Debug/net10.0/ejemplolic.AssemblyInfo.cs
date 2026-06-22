@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ejemplolic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+428169bc8a70f774b3db5e2b01960bd6dd70352a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ejemplolic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ejemplolic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

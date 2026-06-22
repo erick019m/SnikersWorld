@@ -446,3 +446,4 @@ C:\Users\ERICK\OneDrive - Universidad Privada Domingo Savio\Escritorio\ejemploli
 C:\Users\ERICK\OneDrive - Universidad Privada Domingo Savio\Escritorio\ejemplolic\obj\Debug\net10.0\ejemplolic.pdb
 C:\Users\ERICK\OneDrive - Universidad Privada Domingo Savio\Escritorio\ejemplolic\obj\Debug\net10.0\ejemplolic.genruntimeconfig.cache
 C:\Users\ERICK\OneDrive - Universidad Privada Domingo Savio\Escritorio\ejemplolic\obj\Debug\net10.0\ref\ejemplolic.dll
+C:\Users\ERICK\OneDrive - Universidad Privada Domingo Savio\Escritorio\ejemplolic\obj\Debug\net10.0\ejemplolic.sourcelink.json
